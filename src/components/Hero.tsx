@@ -2,8 +2,11 @@ import { Button } from "@/components/ui/button";
 import { ArrowRight, Star } from "lucide-react";
 import heroImage from "@/assets/hero.jpg";
 import egg from '../assets/egg.png';
+import { useNavigate } from "react-router-dom";
 
 const Hero = () => {
+  const navigate = useNavigate();
+
   return (
     <section className="relative min-h-[80vh] flex items-center overflow-hidden">
       {/* Background with gradient overlay */}
@@ -47,6 +50,7 @@ const Hero = () => {
                 variant="outline" 
                 size="lg"
                 className="border-2 border-breakfast-orange text-breakfast-orange hover:bg-breakfast-orange hover:text-white kawaii-hover text-lg px-8 py-6"
+                onClick={() => navigate('/products')}
               >
                 Browse Menu
               </Button>

@@ -2,6 +2,7 @@ import { Button } from "@/components/ui/button";
 import { ShoppingCart, Menu, User } from "lucide-react";
 import { useState } from "react";
 import logo from '../assets/logo.png';
+import { NavLink } from "react-router-dom";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -19,10 +20,38 @@ const Header = () => {
 
         {/* Desktop Navigation */}
         <nav className="hidden md:flex items-center space-x-8">
-          <a href="#" className="font-medium hover:text-breakfast-orange transition-colors">Home</a>
-          <a href="#" className="font-medium hover:text-breakfast-orange transition-colors">Menu</a>
-          <a href="#" className="font-medium hover:text-breakfast-orange transition-colors">About</a>
-          <a href="#" className="font-medium hover:text-breakfast-orange transition-colors">Contact</a>
+          {/* <NavLink to={'/'} className="font-medium hover:text-breakfast-orange transition-colors">
+            Home
+          </NavLink>
+          <NavLink to={'/products'} className="font-medium hover:text-breakfast-orange transition-colors">
+            Products
+          </NavLink> */}
+
+          <NavLink
+            to="/"
+            className={({ isActive }) =>
+              `font-medium transition-colors hover:text-breakfast-orange ${
+                isActive ? 'text-breakfast-orange' : ''
+              }`
+            }
+          >
+            Home
+          </NavLink>
+
+          <NavLink
+            to="/products"
+            className={({ isActive }) =>
+              `font-medium transition-colors hover:text-breakfast-orange ${
+                isActive ? 'text-breakfast-orange' : ''
+              }`
+            }
+          >
+            Products
+          </NavLink>
+
+
+          {/* <a href="#" className="font-medium hover:text-breakfast-orange transition-colors">About</a>
+          <a href="#" className="font-medium hover:text-breakfast-orange transition-colors">Contact</a> */}
         </nav>
 
         {/* Desktop Actions */}
@@ -65,10 +94,27 @@ const Header = () => {
         <div className="md:hidden border-t bg-background">
           <div className="container mx-auto px-4 py-4 space-y-4">
             <nav className="space-y-3">
-              <a href="#" className="block font-medium hover:text-breakfast-orange transition-colors">Home</a>
-              <a href="#" className="block font-medium hover:text-breakfast-orange transition-colors">Menu</a>
-              <a href="#" className="block font-medium hover:text-breakfast-orange transition-colors">About</a>
-              <a href="#" className="block font-medium hover:text-breakfast-orange transition-colors">Contact</a>
+              <NavLink
+                to="/"
+                className={({ isActive }) =>
+                  `block font-medium hover:text-breakfast-orange transition-colors ${
+                    isActive ? 'text-breakfast-orange' : ''
+                  }`
+                }
+              >
+                Home
+              </NavLink>
+
+              <NavLink
+                to="/products"
+                className={({ isActive }) =>
+                  `block font-medium hover:text-breakfast-orange transition-colors ${
+                    isActive ? 'text-breakfast-orange' : ''
+                  }`
+                }
+              >
+                Products
+              </NavLink>
             </nav>
             
             <div className="pt-4 border-t space-y-2">

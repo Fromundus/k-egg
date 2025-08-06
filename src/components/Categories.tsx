@@ -57,7 +57,7 @@ const Categories = () => {
         </div>
 
         {/* Categories Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 lg:gap-6">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 lg:gap-6">
           {categories.map((category) => (
             <Card 
               key={category.id} 
@@ -90,7 +90,7 @@ const Categories = () => {
         </div>
 
         {/* Fun Stats */}
-        <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6">
+        {/* <div className="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6">
           <div className="text-center bg-white/60 backdrop-blur-sm rounded-2xl p-6 shadow-soft">
             <div className="text-3xl mb-2">🥚</div>
             <div className="text-2xl font-fredoka font-bold text-cafe-brown">500+</div>
@@ -114,7 +114,7 @@ const Categories = () => {
             <div className="text-2xl font-fredoka font-bold text-cafe-brown">4.9</div>
             <div className="text-sm text-muted-foreground">Customer Rating</div>
           </div>
-        </div>
+        </div> */}
       </div>
     </section>
   );

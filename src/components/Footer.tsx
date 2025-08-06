@@ -7,7 +7,7 @@ const Footer = () => {
   return (
     <footer className="bg-cafe-brown text-white">
       {/* Newsletter Section */}
-      <div className="cream-gradient py-12">
+      {/* <div className="cream-gradient py-12">
         <div className="container mx-auto px-4">
           <div className="max-w-2xl mx-auto text-center space-y-6">
             <div className="space-y-2">
@@ -35,7 +35,7 @@ const Footer = () => {
             </p>
           </div>
         </div>
-      </div>
+      </div> */}
 
       {/* Main Footer */}
       <div className="py-12">
@@ -128,9 +128,9 @@ const Footer = () => {
         <div className="container mx-auto px-4">
           <div className="flex flex-col md:flex-row justify-between items-center space-y-3 md:space-y-0">
             <div className="flex items-center space-x-1 text-sm text-white/80">
-              <span>© 2024 K-Egg. Made with</span>
-              <Heart className="h-4 w-4 text-red-400 fill-current" />
-              <span>for breakfast lovers everywhere</span>
+              <span>© 2025 K-Egg. Made with</span>
+              <Heart className="h-4 w-4 text-red-400 fill-current" />.
+              {/* <span>for breakfast lovers everywhere</span> */}
             </div>
             
             <div className="flex items-center space-x-6 text-sm">
