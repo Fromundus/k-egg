@@ -1,0 +1,226 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* K-Egg Design System - Cute, pastel, egg-themed colors */
+
+@layer base {
+  :root {
+    /* Soft cream and warm whites for backgrounds */
+    --background: 45 50% 98%;
+    --foreground: 25 15% 25%;
+
+    /* Soft cream cards with warm shadows */
+    --card: 45 40% 97%;
+    --card-foreground: 25 15% 25%;
+
+    --popover: 45 40% 97%;
+    --popover-foreground: 25 15% 25%;
+
+    /* Warm sunny yellow (egg yolk inspired) */
+    --primary: 45 95% 65%;
+    --primary-foreground: 25 15% 25%;
+
+    /* Soft peach/orange (breakfast warmth) */
+    --secondary: 25 75% 88%;
+    --secondary-foreground: 25 15% 25%;
+
+    /* Light cream (eggshell inspired) */
+    --muted: 45 30% 94%;
+    --muted-foreground: 25 15% 55%;
+
+    /* Soft coral accent */
+    --accent: 15 75% 85%;
+    --accent-foreground: 25 15% 25%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Soft borders and inputs */
+    --border: 45 25% 88%;
+    --input: 45 25% 88%;
+    --ring: 45 95% 65%;
+
+    /* K-Egg specific colors */
+    --egg-yolk: 45 95% 65%;
+    --egg-shell: 45 30% 94%;
+    --breakfast-orange: 25 85% 70%;
+    --cafe-brown: 25 35% 45%;
+    --kawaii-pink: 350 75% 85%;
+    --mint-green: 150 45% 80%;
+
+    /* Gradients */
+    --gradient-sunrise: linear-gradient(135deg, hsl(var(--egg-yolk)), hsl(var(--breakfast-orange)));
+    --gradient-cream: linear-gradient(180deg, hsl(var(--background)), hsl(var(--egg-shell)));
+    --gradient-kawaii: linear-gradient(45deg, hsl(var(--kawaii-pink)), hsl(var(--accent)));
+
+    /* Shadows */
+    --shadow-soft: 0 4px 20px hsl(var(--egg-yolk) / 0.15);
+    --shadow-warm: 0 8px 30px hsl(var(--breakfast-orange) / 0.2);
+    --shadow-kawaii: 0 6px 25px hsl(var(--kawaii-pink) / 0.25);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    /* Cozy dark mode with warm tones */
+    --background: 25 15% 8%;
+    --foreground: 45 30% 92%;
+
+    --card: 25 15% 12%;
+    --card-foreground: 45 30% 92%;
+
+    --popover: 25 15% 12%;
+    --popover-foreground: 45 30% 92%;
+
+    --primary: 45 85% 60%;
+    --primary-foreground: 25 15% 15%;
+
+    --secondary: 25 25% 20%;
+    --secondary-foreground: 45 30% 92%;
+
+    --muted: 25 20% 18%;
+    --muted-foreground: 45 15% 65%;
+
+    --accent: 25 35% 25%;
+    --accent-foreground: 45 30% 92%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 25 20% 22%;
+    --input: 25 20% 22%;
+    --ring: 45 85% 60%;
+
+    /* Dark mode K-Egg colors */
+    --egg-yolk: 45 85% 60%;
+    --egg-shell: 25 20% 18%;
+    --breakfast-orange: 25 70% 55%;
+    --cafe-brown: 25 45% 35%;
+    --kawaii-pink: 350 55% 65%;
+    --mint-green: 150 35% 60%;
+
+    --gradient-sunrise: linear-gradient(135deg, hsl(var(--egg-yolk)), hsl(var(--breakfast-orange)));
+    --gradient-cream: linear-gradient(180deg, hsl(var(--background)), hsl(var(--egg-shell)));
+    --gradient-kawaii: linear-gradient(45deg, hsl(var(--kawaii-pink)), hsl(var(--accent)));
+
+    --shadow-soft: 0 4px 20px hsl(var(--egg-yolk) / 0.2);
+    --shadow-warm: 0 8px 30px hsl(var(--breakfast-orange) / 0.25);
+    --shadow-kawaii: 0 6px 25px hsl(var(--kawaii-pink) / 0.3);
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-inter;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-fredoka;
+  }
+}
+
+@layer components {
+  /* K-Egg specific component styles */
+  .egg-bounce {
+    animation: egg-bounce 2s ease-in-out infinite;
+  }
+
+  .kawaii-hover {
+    @apply transition-all duration-300 hover:scale-105 hover:shadow-kawaii;
+  }
+
+  .breakfast-gradient {
+    background: var(--gradient-sunrise);
+  }
+
+  .cream-gradient {
+    background: var(--gradient-cream);
+  }
+
+  .kawaii-gradient {
+    background: var(--gradient-kawaii);
+  }
+
+  .text-egg-yolk {
+    color: hsl(var(--egg-yolk));
+  }
+
+  .text-breakfast-orange {
+    color: hsl(var(--breakfast-orange));
+  }
+
+  .text-cafe-brown {
+    color: hsl(var(--cafe-brown));
+  }
+
+  .bg-kawaii-pink {
+    background-color: hsl(var(--kawaii-pink));
+  }
+
+  .bg-mint-green {
+    background-color: hsl(var(--mint-green));
+  }
+
+  .shadow-soft {
+    box-shadow: var(--shadow-soft);
+  }
+
+  .shadow-warm {
+    box-shadow: var(--shadow-warm);
+  }
+
+  .shadow-kawaii {
+    box-shadow: var(--shadow-kawaii);
+  }
+}
+
+@layer utilities {
+  @keyframes egg-bounce {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    25% { transform: translateY(-10px) rotate(-2deg); }
+    50% { transform: translateY(-5px) rotate(0deg); }
+    75% { transform: translateY(-15px) rotate(2deg); }
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes wiggle {
+    0%, 100% { transform: rotate(0deg); }
+    25% { transform: rotate(-3deg); }
+    75% { transform: rotate(3deg); }
+  }
+
+  .animate-float {
+    animation: float 3s ease-in-out infinite;
+  }
+
+  .animate-wiggle {
+    animation: wiggle 1s ease-in-out infinite;
+  }
+}
